@@ -1,0 +1,13 @@
+How to fix the GitHub repository:
+
+1. Extract this ZIP file on your computer.
+2. Open the extracted folder.
+3. Open the folder named `django-sticky-notes-app`.
+4. Upload the files and folders inside it to GitHub.
+5. Do NOT upload the ZIP file itself to the repository.
+
+Your GitHub repository root should show items such as:
+- README.md
+- capstone.txt
+- git_commands.txt
+- sticky_notes_project/
